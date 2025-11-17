@@ -1,7 +1,8 @@
 # Chandrakanta Bhoi
 
-Welcome to my GitHub! 👋  
-I am a Python developer passionate about building web applications, AI solutions, and automation tools.
+Hi there! 👋  
+I am a **Python developer** passionate about building **web applications, automation tools, and scalable solutions**.  
+I enjoy creating efficient and secure applications for real-world problems.
 
 ---
 
@@ -13,7 +14,9 @@ I am a Python developer passionate about building web applications, AI solutions
 - 🌐 **Django, FastAPI**  
 - 🗄️ **PostgreSQL, MySQL, SQLite**  
 - ⚙️ **Docker, Celery, JWT, Git**  
-- ☁️ **AWS (EC2, S3), Heroku**  
+- ☁️ **AWS (EC2, S3), Heroku, VPS Hosting, Hostinger**  
+- 🌐 **Nginx**  
+- 🛠️ **PuTTY, Cyberduck**
 
 ---
 
